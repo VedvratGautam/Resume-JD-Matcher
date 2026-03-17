@@ -7,7 +7,7 @@ st.set_page_config(page_title="📄 Resume & Job Matcher", layout="centered")
 st.title("📄 Resume & Job Matcher")
 
 st.sidebar.info("""
-This app uses a local LLM via **Ollama**.
+This app uses a local LLM via Ollama.
 1. Install Ollama: https://ollama.ai
 2. Verify the ollama CLI works, by running the below commands in your terminal:
     2.1. Start the Ollama server: `ollama serve` on separate terminal.
